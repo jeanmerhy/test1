@@ -1,0 +1,5 @@
+{
+  "name": "Daily Reflections",
+  "description": "A secure, personal daily journal for capturing thoughts and memories with email authentication.",
+  "requestFramePermissions": []
+}
